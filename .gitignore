@@ -1,0 +1,5 @@
+__pycache__/
+tinyrec/tinyrec_config.json
+_version.py
+build/
+dist/
